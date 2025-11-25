@@ -59,38 +59,38 @@ class Bank {
 }
 
 // TEST YOUR CODE HERE
-const myBank = new Bank('First National');
-console.log(myBank); // Bank { name: "First National" }
-console.log('=================================');
+// const myBank = new Bank('First National');
+// console.log(myBank); // Bank { name: "First National" }
+// console.log('=================================');
 
-const account1 = new BankAccount('001', 'Alice');
-const account2 = new BankAccount('002', 'Bob');
-console.log(account1); // BankAccount { accountNumber: "001", ownerName: "Alice" }
-console.log(account2); // BankAccount { accountNumber: "002", ownerName: "Bob" }
-console.log('=================================');
+// const account1 = new BankAccount('001', 'Alice');
+// const account2 = new BankAccount('002', 'Bob');
+// console.log(account1); // BankAccount { accountNumber: "001", ownerName: "Alice" }
+// console.log(account2); // BankAccount { accountNumber: "002", ownerName: "Bob" }
+// console.log('=================================');
 
-myBank.addAccount(account1);
-myBank.addAccount(account2);
-console.log(myBank.accounts);
-/*
-[
-  BankAccount { accountNumber: "001", ownerName: "Alice" },
-  BankAccount { accountNumber: "002", ownerName: "Bob" }
-]
-*/
-console.log('=================================');
+// myBank.addAccount(account1);
+// myBank.addAccount(account2);
+// console.log(myBank.accounts);
+// /*
+// [
+//   BankAccount { accountNumber: "001", ownerName: "Alice" },
+//   BankAccount { accountNumber: "002", ownerName: "Bob" }
+// ]
+// */
+// console.log('=================================');
 
-account1.deposit(100); // Deposited $100. New Balance: 100
-account1.withdraw(50); // Withdrew $50. New Balance: 50
-account2.deposit(250); // Deposited $250. New Balance: 250
-console.log(myBank.getTotalBalance()); // 300
-console.log('=================================');
+// account1.deposit(100); // Deposited $100. New Balance: 100
+// account1.withdraw(50); // Withdrew $50. New Balance: 50
+// account2.deposit(250); // Deposited $250. New Balance: 250
+// console.log(myBank.getTotalBalance()); // 300
+// console.log('=================================');
 
-console.log(myBank.findAccount('001').ownerName); // "Alice"
-console.log('=================================');
+// console.log(myBank.findAccount('001').ownerName); // "Alice"
+// console.log('=================================');
 
-new BankAccount('003', 'Charlie');
-console.log('Total accounts:', BankAccount.getTotalNumberOfAccounts()); // Should be 3
+// new BankAccount('003', 'Charlie');
+// console.log('Total accounts:', BankAccount.getTotalNumberOfAccounts()); // Should be 3
 
 // DO NOT REMOVE
 module.exports = { BankAccount, Bank };
